@@ -9,32 +9,43 @@ You may access and use these de-identified imaging datasets and annotations (“
 
 ## Tutorial
 **Files**
+
 This was a two-stage challenge. You will need the images provided as stage_2_test.zip. You will also need the training data - stage_2_train.csv - and the sample submission stage_2_sample_submission.csv, which provides the IDs for the test set, as well as a sample of what a submission should look like.
 
 Note: Also review [two-stage FAQs](https://www.kaggle.com/two-stage-frequently-asked-questions) for more details.
 
 **Data Format**
+
 The training data is provided as a set of image Ids and multiple labels, one for each of five sub-types of hemorrhage, plus an additional label for any, which should always be true if any of the sub-type labels is true.
 
 There is also a target column, Label, indicating the probability of whether that type of hemorrhage exists in the indicated image.
 
 There will be 6 rows per image Id. The label indicated by a particular row will look like [Image Id]_[Sub-type Name], as follows:
 
-Id,Label
-1_epidural_hemorrhage,0
-1_intraparenchymal_hemorrhage,0
-1_intraventricular_hemorrhage,0
-1_subarachnoid_hemorrhage,0.6
-1_subdural_hemorrhage,0
-1_any,0.9
+> Id,Label
+
+> 1_epidural_hemorrhage,0
+
+> 1_intraparenchymal_hemorrhage,0
+
+> 1_intraventricular_hemorrhage,0
+
+> 1_subarachnoid_hemorrhage,0.6
+
+> 1_subdural_hemorrhage,0
+
+> 1_any,0.9
 
 **DICOM Images**
+
 All provided images are in DICOM format. DICOM images contain associated metadata. This will include PatientID, StudyInstanceUID, SeriesInstanceUID, and other features.
 
 **Prediction**
+
 In this challenge competitors predicted whether a hemorrhage exists in a given image, and what type it is.
 
 **File descriptions**
+
 stage_2_train.csv - the training set. Contains Ids and target information.
 stage_2_sample_submission.csv - a sample submission file in the correct format. Contains Ids for the test set.
 Data fields

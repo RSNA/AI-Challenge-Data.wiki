@@ -21,19 +21,13 @@ There is also a target column, Label, indicating the probability of whether that
 
 There will be 6 rows per image Id. The label indicated by a particular row will look like [Image Id]_[Sub-type Name], as follows:
 
-> Id,Label
-
-> 1_epidural_hemorrhage,0
-
-> 1_intraparenchymal_hemorrhage,0
-
-> 1_intraventricular_hemorrhage,0
-
-> 1_subarachnoid_hemorrhage,0.6
-
-> 1_subdural_hemorrhage,0
-
-> 1_any,0.9
+Id,Label <br>
+1_epidural_hemorrhage,0  <br>
+1_intraparenchymal_hemorrhage,0  <br>
+1_intraventricular_hemorrhage,0  <br>
+1_subarachnoid_hemorrhage,0.6  <br>
+1_subdural_hemorrhage,0  <br>
+1_any,0.9  <br>
 
 **DICOM Images**
 
@@ -50,4 +44,7 @@ stage_2_sample_submission.csv - a sample submission file in the correct format. 
 Data fields
 Id - An image Id. Each Id corresponds to a unique image, and will contain an underscore .
 Label - The probability of whether that sub-type of hemorrhage (or any hemorrhage in the case of any) exists in the indicated image.
+
+## Download
+
 

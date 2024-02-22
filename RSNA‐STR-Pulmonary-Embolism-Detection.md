@@ -68,3 +68,4 @@ The image below is a flowchart outlining the relationships between labels. Note 
 
 Note that predictions were required to adhere to the expected label hierarchy defined in this diagram, and the host verified that prospective winners did not make conflicting label predictions. The requirements submissions were held to are [specified by the host in this post](https://www.kaggle.com/c/rsna-str-pulmonary-embolism-detection/discussion/183473), and the code used to check compliance with these requirements is [available in this notebook](https://www.kaggle.com/anthracene/host-confirmed-label-consistency-check).
 
+## Download

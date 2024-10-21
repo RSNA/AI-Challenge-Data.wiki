@@ -32,3 +32,4 @@ _[train/test].csv_ Metadata for each patient and image. Only the first few rows 
 * difficult_negative_case - True if the case was unusually difficult. Only provided for train.
 
 ## Download
+[Medical Imaging Resource for AI (MIRA)](https://mira.rsna.org/dataset/3)
